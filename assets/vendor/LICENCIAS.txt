@@ -1,0 +1,6 @@
+Librerías de terceros incluidas (todas de licencia libre):
+- Bootstrap 5.3.3 — MIT — https://getbootstrap.com
+- Bootstrap Icons 1.11.3 — MIT — https://icons.getbootstrap.com
+- Chart.js 4.4.1 — MIT — https://www.chartjs.org
+- Public Sans — SIL Open Font License 1.1 — https://public-sans.digital.gov
+- League Spartan — SIL Open Font License 1.1 — https://www.theleagueofmoveabletype.com
