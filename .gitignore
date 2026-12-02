@@ -1,0 +1,10 @@
+# Datos de conexión y archivos que genera el instalador
+config.php
+instalado.lock
+# Credenciales: nunca al repositorio
+CREDENCIALES*
+*.env
+.env*
+# Sistema
+.DS_Store
+Thumbs.db
